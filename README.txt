@@ -1,0 +1,1 @@
+Sentiment analysis of Amazon customer reviews using the Spacy medium english model
